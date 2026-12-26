@@ -575,6 +575,7 @@
 | [1068-product-sales-analysis-i](https://github.com/ashishkuniyal/DSA/tree/master/1068-product-sales-analysis-i) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/ashishkuniyal/DSA/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/ashishkuniyal/DSA/tree/master/1148-article-views-i) |
+| [1164-product-price-at-a-given-date](https://github.com/ashishkuniyal/DSA/tree/master/1164-product-price-at-a-given-date) |
 | [1211-queries-quality-and-percentage](https://github.com/ashishkuniyal/DSA/tree/master/1211-queries-quality-and-percentage) |
 | [1280-students-and-examinations](https://github.com/ashishkuniyal/DSA/tree/master/1280-students-and-examinations) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/ashishkuniyal/DSA/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
