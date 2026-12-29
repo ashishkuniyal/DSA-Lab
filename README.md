@@ -598,6 +598,7 @@
 | [1211-queries-quality-and-percentage](https://github.com/ashishkuniyal/DSA/tree/master/1211-queries-quality-and-percentage) |
 | [1280-students-and-examinations](https://github.com/ashishkuniyal/DSA/tree/master/1280-students-and-examinations) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/ashishkuniyal/DSA/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+| [1667-fix-names-in-a-table](https://github.com/ashishkuniyal/DSA/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/ashishkuniyal/DSA/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/ashishkuniyal/DSA/tree/master/1729-find-followers-count) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/ashishkuniyal/DSA/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
